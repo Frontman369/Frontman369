@@ -1,3 +1,5 @@
+![Profile views](https://komarev.com/ghpvc/?username=Frontman369&style=flat-square)
+
 ## Hi there 👋
 
 <!--

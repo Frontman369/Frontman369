@@ -1,4 +1,4 @@
-![Profile views](https://komarev.com/ghpvc/?username=Frontman369&style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=Frontman369&style=flat-square&color=8B0000)
 
 ## Hi there 👋
 
